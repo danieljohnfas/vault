@@ -596,6 +596,79 @@ const tasks = {
     console.log(`  queue outcomes (claimed in 30d): ${done.map(r => `${r.status}=${r.n}`).join(', ')}`);
   },
 
+  // Read-only: why D1 rejects queries. Probes the database, then reads Cloudflare's
+  // analytics: hourly load, the costliest queries, and Worker errors (counts only).
+  async 'd1-health'({ hours = 48 } = {}) {
+    for (const sql of ['SELECT 1 AS ok', 'SELECT COUNT(*) AS n FROM sites']) {
+      const outcomes = [];
+      for (let i = 0; i < 5; i++) {
+        const t = Date.now();
+        try { await d1(sql); outcomes.push(`ok ${Date.now() - t}ms`); }
+        catch (e) { outcomes.push(`FAIL ${Date.now() - t}ms ${e.message.slice(0, 160)}`); }
+      }
+      console.log(`  probe "${sql}":\n    ${outcomes.join('\n    ')}`);
+    }
+    const info = await cf(`/accounts/${ACCOUNT}/d1/database/${DB_ID}`);
+    if (info.ok) {
+      const { file_size, num_tables, version, read_replication } = info.result || {};
+      console.log(`  database: size=${(file_size / 1e6).toFixed(1)}MB tables=${num_tables} version=${version} read_replication=${JSON.stringify(read_replication || null)}`);
+    } else console.log(`  database info: ${info.status} ${info.errors.join('; ')}`);
+
+    const since = new Date(Date.now() - hours * 3600e3);
+    const dbVars = { acc: ACCOUNT, db: DB_ID, sinceT: since.toISOString() };
+    const gql = async (label, query, variables) => {
+      const r = await fetch('https://api.cloudflare.com/client/v4/graphql', {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ query, variables }),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (j.errors && j.errors.length) { console.log(`  ${label}: GraphQL error ${j.errors.map(e => e.message).join('; ').slice(0, 300)}`); return null; }
+      return j.data && j.data.viewer && j.data.viewer.accounts && j.data.viewer.accounts[0];
+    };
+
+    const load = await gql('d1 hourly', `query($acc:String!,$db:String!,$sinceT:Time!){viewer{accounts(filter:{accountTag:$acc}){
+      d1AnalyticsAdaptiveGroups(limit:500,filter:{databaseId:$db,datetimeHour_geq:$sinceT},orderBy:[datetimeHour_ASC]){
+        sum{readQueries writeQueries rowsRead rowsWritten} avg{queryBatchTimeMs} dimensions{datetimeHour}}}}}`, dbVars);
+    if (load) {
+      const rows = load.d1AnalyticsAdaptiveGroups || [];
+      let reads = 0;
+      console.log(`  d1 per hour (UTC) | read q | write q | rows read | rows written | avg batch ms`);
+      for (const g of rows) {
+        reads += g.sum.rowsRead;
+        console.log(`    ${g.dimensions.datetimeHour.slice(5, 13)} | ${g.sum.readQueries} | ${g.sum.writeQueries} | ${g.sum.rowsRead} | ${g.sum.rowsWritten} | ${Math.round(g.avg.queryBatchTimeMs)}`);
+      }
+      console.log(`  total rows read in ${hours}h: ${reads}`);
+    }
+
+    const top = await gql('d1 top queries', `query($acc:String!,$db:String!,$sinceT:Time!){viewer{accounts(filter:{accountTag:$acc}){
+      d1QueriesAdaptiveGroups(limit:15,filter:{databaseId:$db,datetime_geq:$sinceT},orderBy:[sum_queryDurationMs_DESC]){
+        count sum{queryDurationMs rowsRead rowsWritten} dimensions{query}}}}}`, dbVars);
+    if (top) {
+      console.log(`  costliest queries (${hours}h) | runs | total ms | rows read | rows written | query`);
+      for (const g of top.d1QueriesAdaptiveGroups || []) {
+        const q = g.dimensions.query.replace(/\s+/g, ' ').slice(0, 220);
+        console.log(`    ${g.count} | ${Math.round(g.sum.queryDurationMs)} | ${g.sum.rowsRead} | ${g.sum.rowsWritten} | ${q}`);
+      }
+    }
+
+    const workers = await gql('worker errors', `query($acc:String!,$sinceT:Time!){viewer{accounts(filter:{accountTag:$acc}){
+      workersInvocationsAdaptive(limit:500,filter:{scriptName:"${WORKER}",datetime_geq:$sinceT},orderBy:[datetimeHour_ASC]){
+        sum{requests errors} dimensions{datetimeHour status}}}}}`, { acc: ACCOUNT, sinceT: since.toISOString() });
+    if (workers) {
+      const byHour = {};
+      for (const g of workers.workersInvocationsAdaptive || []) {
+        const h = g.dimensions.datetimeHour.slice(5, 13);
+        byHour[h] = byHour[h] || { requests: 0, errors: 0, statuses: {} };
+        byHour[h].requests += g.sum.requests;
+        byHour[h].errors += g.sum.errors;
+        byHour[h].statuses[g.dimensions.status] = (byHour[h].statuses[g.dimensions.status] || 0) + g.sum.requests;
+      }
+      console.log(`  worker per hour (UTC) | requests | errors | outcome`);
+      for (const [h, v] of Object.entries(byHour)) console.log(`    ${h} | ${v.requests} | ${v.errors} | ${JSON.stringify(v.statuses)}`);
+    }
+  },
+
   // Live checks from the runner (Cloudflare may challenge CI IPs on some paths).
   async 'live-check'({ paths }) {
     for (const p of paths) {
