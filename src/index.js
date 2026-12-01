@@ -572,8 +572,8 @@ class CanonicalInjector {
 // Cloudflare's cache (per data centre), so a crawl or a traffic spike does not
 // turn every request into full-table reads.
 const EDGE_CACHE_SECONDS = {
-  '/api/sites': 300, '/api/site-count': 600, '/api/site': 600, '/api/alternatives': 900,
-  '/api/site-of-the-day': 3600, '/api/site-of-the-week': 3600, '/api/trending': 600,
+  '/api/sites': 1800, '/api/site-count': 3600, '/api/site': 600, '/api/alternatives': 900,
+  '/api/site-of-the-day': 3600, '/api/site-of-the-week': 3600, '/api/trending': 1800,
   '/sitemap.xml': 3600, '/rss.xml': 1800,
 };
 // The shuffled homepage order comes in this many variants (picked by the session's
@@ -614,16 +614,45 @@ async function edgeCachedJson(ctx, name, ttl, compute) {
   return value;
 }
 
+/**
+ * A JSON value computed at most about once per ttl seconds worldwide: each data
+ * centre keeps it in its edge cache for up to 15 minutes and otherwise reads the
+ * shared copy from KV, so a full-table query no longer runs once per data centre.
+ * The KV copy outlives its ttl, so when D1 fails (e.g. the free tier's daily read
+ * limit) the last good value is served instead of an error.
+ */
+async function globalCachedJson(env, ctx, name, ttl, compute) {
+  const kv = env.PUSH_SUBSCRIBERS;
+  return edgeCachedJson(ctx, name, Math.min(ttl, 900), async () => {
+    const kvKey = `cache:${name}`;
+    const saved = kv ? await kv.get(kvKey, 'json').catch(() => null) : null;
+    if (saved && Date.now() - saved.at < ttl * 1000) return saved.value;
+    let value;
+    try {
+      value = await compute();
+    } catch (err) {
+      if (saved) return saved.value;
+      throw err;
+    }
+    if (kv) {
+      ctx.waitUntil(kv.put(kvKey, JSON.stringify({ at: Date.now(), value }), { expirationTtl: GLOBAL_CACHE_KEEP_SECONDS }).catch(() => {}));
+    }
+    return value;
+  });
+}
+// How long a shared copy stays usable as a fallback after its ttl has passed.
+const GLOBAL_CACHE_KEEP_SECONDS = 3 * 24 * 3600;
+
 // Listings for server-rendered internal links (homepage, category hubs, guides).
 // Only rows rated MIN_INDEXABLE_RATING or higher can be linked, so the query reads
-// just those (idx_rating); the result is cached at the edge for an hour and in
-// the isolate for ten minutes.
+// just those (idx_rating); the result is shared worldwide for an hour (KV), kept
+// at each edge for 15 minutes and in the isolate for ten.
 const LINK_SNAPSHOT_TTL_MS = 10 * 60 * 1000;
 let linkSnapshot = { at: 0, sites: null, nameIndex: null };
 
 async function getLinkSnapshot(env, ctx) {
   if (linkSnapshot.sites && Date.now() - linkSnapshot.at < LINK_SNAPSHOT_TTL_MS) return linkSnapshot;
-  const rows = await edgeCachedJson(ctx, 'link-snapshot-v1', 3600, async () =>
+  const rows = await globalCachedJson(env, ctx, 'link-snapshot-v1', 3600, async () =>
     (await env.hv_directory.prepare(
       `SELECT ${LINK_COLUMNS} FROM sites WHERE rating >= ${MIN_INDEXABLE_RATING} AND ${NOT_PROHIBITED_SQL}`
     ).all()).results);
@@ -1261,10 +1290,16 @@ async function handleRequest(request, env, ctx) {
         
         // WHERE clause shared by count + data query (no exclude needed)
         const whereClause = ' WHERE ' + conditions.join(' AND ');
-        const countResult = await env.hv_directory.prepare(
-          'SELECT COUNT(*) as count FROM sites' + whereClause
-        ).bind(...params).first();
-        const total = countResult ? countResult.count : 0;
+        // The total only changes when listings are added or removed, and the count is a
+        // full-table scan, so it is kept per filter set (not per page or sort) for an hour.
+        const countKey = new URLSearchParams({ q: q || '', category: category || '', tags: tagsStr || '' });
+        const countParams = [...params];
+        const total = await edgeCachedJson(ctx, `sites-count-v1?${countKey}`, 3600, async () => {
+          const countResult = await env.hv_directory.prepare(
+            'SELECT COUNT(*) as count FROM sites' + whereClause
+          ).bind(...countParams).first();
+          return countResult ? countResult.count : 0;
+        });
 
         query += whereClause;
 
