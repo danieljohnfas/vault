@@ -591,6 +591,11 @@ function edgeCacheKey(url) {
 
 const edgeCache = () => (typeof caches !== 'undefined' ? caches.default : null);
 
+// The last sitemap built from D1, served when D1 is failing (see /sitemap.xml).
+const SITEMAP_KV_KEY = 'cache:sitemap-xml';
+// Set on fallback sitemaps so the edge cache does not keep them for the full hour.
+const SITEMAP_FALLBACK_HEADER = 'X-Sitemap-Fallback';
+
 /** A JSON value computed at most once per ttl seconds per data centre. */
 async function edgeCachedJson(ctx, name, ttl, compute) {
   const cache = edgeCache();
@@ -762,7 +767,7 @@ export default {
       const hit = await cache.match(key);
       if (hit) return hit;
       const res = await handleRequest(request, env, ctx);
-      if (res.status === 200 && !res.headers.has('Set-Cookie')) {
+      if (res.status === 200 && !res.headers.has('Set-Cookie') && !res.headers.has(SITEMAP_FALLBACK_HEADER)) {
         const copy = new Response(res.clone().body, res);
         copy.headers.set('Cache-Control', `public, max-age=${ttl}`);
         ctx.waitUntil(cache.put(key, copy).catch(() => {}));
@@ -899,10 +904,18 @@ async function handleRequest(request, env, ctx) {
 
     if (url.pathname === '/sitemap.xml') {
       const staticLastMod = '2026-10-29';
+      const wrapUrlset = body => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}</urlset>`;
+      const xmlHeaders = { 'Content-Type': 'application/xml; charset=utf-8' };
       let urls = SITEMAP_STATIC_PAGES.map(p => `  <url>\n    <loc>https://hentaivault.me${p}</loc>\n    <lastmod>${staticLastMod}</lastmod>\n  </url>\n`).join('');
       if (env.hv_directory) {
-        try {
-          const rows = await env.hv_directory.prepare(
+        // D1 rejects queries in bursts (overload / read caps), so retry briefly, then
+        // fall back to the last good sitemap kept in KV instead of answering 503:
+        // a failing sitemap makes Google stop reading it at all.
+        let rows = null;
+        let lastErr = null;
+        for (let attempt = 0; attempt < 3 && !rows; attempt++) {
+          try {
+            rows = (await env.hv_directory.prepare(
             `SELECT id, url, category, rating, added_at,
                     json_extract(data_json, '$.name') AS name,
                     json_extract(data_json, '$.description') AS description,
@@ -911,24 +924,39 @@ async function handleRequest(request, env, ctx) {
                     json_extract(data_json, '$.tags') AS tags,
                     json_extract(data_json, '$.releasedAt') AS releasedAt
              FROM sites ORDER BY rating DESC, added_at DESC`
-          ).all();
-          for (const row of rows.results) {
-            if (!isIndexable(row)) continue;
-            const lastmod = (row.added_at && row.added_at.length >= 10) ? `\n    <lastmod>${row.added_at.slice(0, 10)}</lastmod>` : '';
-            urls += `  <url>\n    <loc>https://hentaivault.me/site?id=${escapeHTML(encodeURIComponent(row.id))}</loc>${lastmod}\n  </url>\n`;
+            ).all()).results;
+          } catch (err) {
+            lastErr = err;
+            if (attempt < 2) await new Promise(r => setTimeout(r, 300 * (attempt + 1)));
           }
-        } catch (err) {
-          console.error('Sitemap D1 error:', err);
-          return new Response('Sitemap temporarily unavailable', { status: 503, headers: { 'Retry-After': '600' } });
+        }
+        if (!rows) {
+          console.error('Sitemap D1 error, serving fallback:', lastErr);
+          const saved = env.PUSH_SUBSCRIBERS
+            ? await env.PUSH_SUBSCRIBERS.get(SITEMAP_KV_KEY).catch(() => null)
+            : null;
+          return new Response(saved || wrapUrlset(urls), {
+            status: 200,
+            headers: { ...xmlHeaders, 'Cache-Control': 'public, max-age=300', [SITEMAP_FALLBACK_HEADER]: saved ? 'last-good' : 'static-only' },
+          });
+        }
+        for (const row of rows) {
+          if (!isIndexable(row)) continue;
+          const lastmod = (row.added_at && row.added_at.length >= 10) ? `\n    <lastmod>${row.added_at.slice(0, 10)}</lastmod>` : '';
+          urls += `  <url>\n    <loc>https://hentaivault.me/site?id=${escapeHTML(encodeURIComponent(row.id))}</loc>${lastmod}\n  </url>\n`;
         }
       }
-      const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}</urlset>`;
+      const xml = wrapUrlset(urls);
+      if (env.hv_directory && env.PUSH_SUBSCRIBERS) {
+        // Write only when it changed: KV writes are capped per day on the free plan.
+        ctx.waitUntil((async () => {
+          const prev = await env.PUSH_SUBSCRIBERS.get(SITEMAP_KV_KEY);
+          if (prev !== xml) await env.PUSH_SUBSCRIBERS.put(SITEMAP_KV_KEY, xml);
+        })().catch(() => {}));
+      }
       return new Response(xml, {
         status: 200,
-        headers: {
-          'Content-Type': 'application/xml; charset=utf-8',
-          'Cache-Control': 'public, max-age=3600',
-        }
+        headers: { ...xmlHeaders, 'Cache-Control': 'public, max-age=3600' },
       });
     }
 
