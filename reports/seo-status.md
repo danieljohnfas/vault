@@ -1,32 +1,33 @@
 # 🤖 HentaiVault SEO Auto-Monitor Report
-_Last run: 2026-12-01 01:48:38 UTC • Live mode_
+_Last run: 2026-12-02 02:03:30 UTC • Live mode_
 
 ---
 
 ## 📊 GSC Snapshot (Last 7 Days)
 | Metric | Value |
 |---|---|
-| Total Clicks | **13** |
-| Total Impressions | **55** |
-| Average CTR | **23.64%** |
-| Average Position | **11.5** |
+| Total Clicks | **9** |
+| Total Impressions | **47** |
+| Average CTR | **19.15%** |
+| Average Position | **11.6** |
 
 ## 📅 Week-over-Week Trend
 | Metric | This Week | Last Week | Change |
 |---|---|---|---|
-| Clicks | 13 | 22 | 📉 -9 |
-| Impressions | 55 | 70 | 📉 -15 |
+| Clicks | 9 | 25 | 📉 -16 |
+| Impressions | 47 | 76 | 📉 -29 |
 
 ## 🔍 Top 10 Queries by Clicks
 | Query | Clicks | Impressions | CTR | Position |
 |---|---|---|---|---|
-| `hentaivault` | 13 | 46 | 28.26% | 1.7 |
+| `hentaivault` | 9 | 38 | 23.68% | 1.7 |
 | `hent vault` | 0 | 6 | 0.00% | 5.0 |
 | `hentaihaven alternatives` | 0 | 1 | 0.00% | 35.0 |
 | `hintaivault` | 0 | 2 | 0.00% | 4.5 |
 
 ## ⚠️ Issues Detected
-- 🔴 Clicks dropped 40.9% vs last week (22 → 13)
+- 🔴 Clicks dropped 64.0% vs last week (25 → 9)
+- 🔴 Impressions dropped 38.2% vs last week (76 → 47)
 - 🔴 1 non-branded keyword opportunities detected — top: "hent vault" (pos 5.0, 6 impressions)
 
 ## 🔧 Fixes Applied This Run
@@ -43,7 +44,7 @@ _Queries where we appear but don't rank well yet — highest ROI targets_
 ## 🏥 Traffic Health
 | Signal | Value |
 |---|---|
-| Branded Clicks | 13 (100.0%) |
+| Branded Clicks | 9 (100.0%) |
 | Non-Branded Clicks | 0 (0.0%) |
 | Organic Diversity Score | 1 active non-branded opportunities |
 
