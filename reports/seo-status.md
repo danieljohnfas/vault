@@ -1,26 +1,26 @@
 # 🤖 HentaiVault SEO Auto-Monitor Report
-_Last run: 2026-12-07 07:50:51 UTC • Live mode_
+_Last run: 2026-12-08 01:49:45 UTC • Live mode_
 
 ---
 
 ## 📊 GSC Snapshot (Last 7 Days)
 | Metric | Value |
 |---|---|
-| Total Clicks | **16** |
-| Total Impressions | **84** |
-| Average CTR | **19.05%** |
+| Total Clicks | **14** |
+| Total Impressions | **74** |
+| Average CTR | **18.92%** |
 | Average Position | **40.8** |
 
 ## 📅 Week-over-Week Trend
 | Metric | This Week | Last Week | Change |
 |---|---|---|---|
-| Clicks | 16 | 11 | 📈 +5 |
-| Impressions | 84 | 54 | 📈 +30 |
+| Clicks | 14 | 13 | 📈 +1 |
+| Impressions | 74 | 55 | 📈 +19 |
 
 ## 🔍 Top 10 Queries by Clicks
 | Query | Clicks | Impressions | CTR | Position |
 |---|---|---|---|---|
-| `hentaivault` | 16 | 70 | 22.86% | 1.9 |
+| `hentaivault` | 14 | 60 | 23.33% | 1.9 |
 | `hent vault` | 0 | 2 | 0.00% | 3.5 |
 | `hentai valut` | 0 | 3 | 0.00% | 4.0 |
 | `hentaiova` | 0 | 1 | 0.00% | 84.0 |
@@ -41,7 +41,7 @@ _No non-branded queries detected in GSC data yet. Growth expected as blog posts 
 ## 🏥 Traffic Health
 | Signal | Value |
 |---|---|
-| Branded Clicks | 16 (100.0%) |
+| Branded Clicks | 14 (100.0%) |
 | Non-Branded Clicks | 0 (0.0%) |
 | Organic Diversity Score | 0 active non-branded opportunities |
 
