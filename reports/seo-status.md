@@ -1,5 +1,5 @@
 # 🤖 HentaiVault SEO Auto-Monitor Report
-_Last run: 2026-12-10 22:26:08 UTC • Live mode_
+_Last run: 2026-12-11 14:53:55 UTC • Live mode_
 
 ---
 
@@ -7,29 +7,27 @@ _Last run: 2026-12-10 22:26:08 UTC • Live mode_
 | Metric | Value |
 |---|---|
 | Total Clicks | **29** |
-| Total Impressions | **91** |
-| Average CTR | **31.87%** |
-| Average Position | **52.3** |
+| Total Impressions | **79** |
+| Average CTR | **36.71%** |
+| Average Position | **43.3** |
 
 ## 📅 Week-over-Week Trend
 | Metric | This Week | Last Week | Change |
 |---|---|---|---|
 | Clicks | 29 | 12 | 📈 +17 |
-| Impressions | 91 | 55 | 📈 +36 |
+| Impressions | 79 | 70 | 📈 +9 |
 
 ## 🔍 Top 10 Queries by Clicks
 | Query | Clicks | Impressions | CTR | Position |
 |---|---|---|---|---|
-| `hentaivault` | 29 | 76 | 38.16% | 1.6 |
-| `hentai valut` | 0 | 3 | 0.00% | 5.0 |
+| `hentaivault` | 29 | 67 | 43.28% | 1.6 |
+| `hent vault` | 0 | 1 | 0.00% | 10.0 |
+| `hentai valut` | 0 | 2 | 0.00% | 5.5 |
 | `hentai vault` | 0 | 1 | 0.00% | 90.0 |
 | `hentai vult` | 0 | 1 | 0.00% | 10.0 |
 | `hentaiova` | 0 | 1 | 0.00% | 84.0 |
 | `hentaiviol` | 0 | 1 | 0.00% | 99.0 |
 | `hentaivm` | 0 | 5 | 0.00% | 46.0 |
-| `hentaivoqt` | 0 | 1 | 0.00% | 9.0 |
-| `hentaivp` | 0 | 1 | 0.00% | 79.0 |
-| `nhitomivv` | 0 | 1 | 0.00% | 99.0 |
 
 ## ⚠️ Issues Detected
 _No critical issues detected this run._
