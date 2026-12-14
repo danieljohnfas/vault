@@ -1,5 +1,5 @@
 # 📊 HentaiVault — Full Multi-Source Analytics Report
-_Generated: 2026-12-06 17:44:35 UTC_
+_Generated: 2026-12-14 00:41:55 UTC_
 
 > Data pulled from: **Google Search Console** (GSC) · **Cloudflare Analytics** · **Google Analytics 4** (GA4)
 
@@ -11,58 +11,65 @@ _Organic search performance — clicks, impressions, CTR, position_
 ### 📅 Overview by Period
 | Period | Clicks | Impressions | CTR | Avg Position |
 |---|---|---|---|---|
-| Last 7 days  | **13** | 81 | 16.05% | 7.2 |
-| Last 28 days | **77** | 274 | 28.10% | 4.6 |
-| Last 90 days | **175** | 708 | 24.72% | 4.6 |
-| All time (16 mo) | **981** | 62,989 | 1.56% | 6.8 |
+| Last 7 days  | **30** | 82 | 36.59% | 10.5 |
+| Last 28 days | **80** | 281 | 28.47% | 6.5 |
+| Last 90 days | **193** | 722 | 26.73% | 5.2 |
+| All time (16 mo) | **1,011** | 63,055 | 1.60% | 6.8 |
 
 ### 📈 28-Day vs Previous 28-Day
 | Metric | Current 28d | Previous 28d | Change |
 |---|---|---|---|
-| Clicks      | 77      | 49      | 📈 +28 (57.1%) |
-| Impressions | 274 | 204 | 📈 +70 (34.3%) |
+| Clicks      | 80      | 67      | 📈 +13 (19.4%) |
+| Impressions | 281 | 247 | 📈 +34 (13.8%) |
 
 ### 🔝 Top 20 Queries (Last 28 Days)
 | # | Query | Clicks | Impressions | CTR | Position |
 |---|---|---|---|---|---|
-| 1 | `hentaivault` | 77 | 241 | 31.95% | 1.9 |
-| 2 | `hent vault` | 0 | 11 | 0.00% | 4.6 |
-| 3 | `hentai valut` | 0 | 3 | 0.00% | 4.0 |
-| 4 | `hentaihaven alternatives` | 0 | 1 | 0.00% | 35.0 |
-| 5 | `hentaisun` | 0 | 1 | 0.00% | 44.0 |
-| 6 | `hentaivhtape` | 0 | 1 | 0.00% | 55.0 |
-| 7 | `hentaivm` | 0 | 6 | 0.00% | 47.8 |
-| 8 | `hentaivoqt` | 0 | 3 | 0.00% | 9.7 |
-| 9 | `hentaivp` | 0 | 1 | 0.00% | 79.0 |
-| 10 | `hintaivault` | 0 | 4 | 0.00% | 5.5 |
-| 11 | `nhitomivv` | 0 | 1 | 0.00% | 99.0 |
-| 12 | `sejuai.com` | 0 | 1 | 0.00% | 78.0 |
+| 1 | `hentaivault` | 80 | 230 | 34.78% | 1.8 |
+| 2 | `hent vault` | 0 | 17 | 0.00% | 4.5 |
+| 3 | `hentai streaming site` | 0 | 2 | 0.00% | 8.5 |
+| 4 | `hentai valut` | 0 | 6 | 0.00% | 5.2 |
+| 5 | `hentai vault` | 0 | 2 | 0.00% | 49.5 |
+| 6 | `hentai vult` | 0 | 1 | 0.00% | 10.0 |
+| 7 | `hentaihaven alternatives` | 0 | 1 | 0.00% | 35.0 |
+| 8 | `hentaiova` | 0 | 1 | 0.00% | 84.0 |
+| 9 | `hentaisun` | 0 | 1 | 0.00% | 44.0 |
+| 10 | `hentaivax` | 0 | 1 | 0.00% | 10.0 |
+| 11 | `hentaivf` | 0 | 1 | 0.00% | 59.0 |
+| 12 | `hentaivietsup` | 0 | 4 | 0.00% | 85.5 |
+| 13 | `hentaiviol` | 0 | 1 | 0.00% | 99.0 |
+| 14 | `hentaivm` | 0 | 5 | 0.00% | 46.0 |
+| 15 | `hentaivoqt` | 0 | 1 | 0.00% | 9.0 |
+| 16 | `hentaivp` | 0 | 1 | 0.00% | 79.0 |
+| 17 | `hintaivault` | 0 | 4 | 0.00% | 5.5 |
+| 18 | `nhitomivv` | 0 | 1 | 0.00% | 99.0 |
+| 19 | `sejuai.com` | 0 | 1 | 0.00% | 78.0 |
 
 ### 📄 Top 15 Pages (Last 28 Days)
 | Page | Clicks | Impressions | CTR | Position |
 |---|---|---|---|---|
-| `/` | 98 | 450 | 21.78% | 5.4 |
+| `/` | 103 | 436 | 23.62% | 6.9 |
 
 ### 🌍 Top 10 Countries (GSC, Last 28 Days)
 | Country | Clicks | Impressions |
 |---|---|---|
-| usa | 10 | 66 |
-| mex | 9 | 14 |
-| irq | 8 | 16 |
-| sau | 5 | 11 |
-| aus | 4 | 13 |
-| egy | 4 | 13 |
-| vnm | 4 | 33 |
-| bra | 3 | 20 |
-| che | 3 | 4 |
-| gbr | 3 | 5 |
+| usa | 16 | 80 |
+| deu | 8 | 21 |
+| mex | 8 | 13 |
+| irq | 7 | 12 |
+| aus | 4 | 15 |
+| sau | 4 | 7 |
+| vnm | 4 | 28 |
+| dza | 3 | 9 |
+| ind | 3 | 13 |
+| kaz | 3 | 4 |
 
 ### 📱 Device Breakdown (GSC, Last 28 Days)
 | Device | Clicks | Impressions | CTR | Position |
 |---|---|---|---|---|
-| MOBILE | 77 | 359 | 21.45% | 4.2 |
-| DESKTOP | 18 | 73 | 24.66% | 11.9 |
-| TABLET | 3 | 18 | 16.67% | 2.3 |
+| MOBILE | 79 | 336 | 23.51% | 4.5 |
+| DESKTOP | 20 | 83 | 24.10% | 17.6 |
+| TABLET | 4 | 17 | 23.53% | 2.2 |
 
 ---
 
@@ -72,24 +79,16 @@ _Raw server-level traffic — all bots, direct hits, API calls included_
 ### 📅 Traffic Overview
 | Metric | Last 30 Days | Last 52 Weeks (1 Year) |
 |---|---|---|
-| Total Requests | **114,263** | **0** |
-| Page Views | 38,231 | 0 |
-| Unique Visitors | 34,539 | 0 |
-| Bandwidth | 1.31 GB | 0.00 GB |
-| Threats Blocked | 🛡️ 608 | 🛡️ 0 |
-| Cache Hit Rate | 45.2% | 0% |
+| Total Requests | **119,949** | **0** |
+| Page Views | 41,537 | 0 |
+| Unique Visitors | 34,902 | 0 |
+| Bandwidth | 1.34 GB | 0.00 GB |
+| Threats Blocked | 🛡️ 594 | 🛡️ 0 |
+| Cache Hit Rate | 46.0% | 0% |
 
 ### 📆 Daily Traffic (Last 30 Days)
 | Date | Requests | Page Views | Unique Visitors | Threats | Cache Hit |
 |---|---|---|---|---|---|
-| 2026-11-07 | 3,135 | 838 | 770 | 47 | 45% |
-| 2026-11-08 | 2,105 | 607 | 591 | 7 | 49% |
-| 2026-11-09 | 2,452 | 632 | 842 | 11 | 40% |
-| 2026-11-10 | 1,522 | 686 | 650 | 3 | 57% |
-| 2026-11-11 | 3,246 | 916 | 1,135 | 4 | 51% |
-| 2026-11-12 | 3,556 | 1,432 | 855 | 16 | 55% |
-| 2026-11-13 | 2,742 | 720 | 936 | 14 | 41% |
-| 2026-11-14 | 2,496 | 824 | 1,129 | 8 | 50% |
 | 2026-11-15 | 2,670 | 790 | 1,055 | 5 | 45% |
 | 2026-11-16 | 3,178 | 729 | 1,197 | 12 | 33% |
 | 2026-11-17 | 3,567 | 862 | 883 | 24 | 32% |
@@ -111,31 +110,39 @@ _Raw server-level traffic — all bots, direct hits, API calls included_
 | 2026-12-03 | 3,155 | 1,668 | 1,015 | 6 | 74% |
 | 2026-12-04 | 3,266 | 1,772 | 1,785 | 2 | 67% |
 | 2026-12-05 | 8,166 | 4,494 | 4,153 | 5 | 68% |
-| 2026-12-06 | 3,540 | 2,102 | 2,135 | 2 | 71% |
+| 2026-12-06 | 5,889 | 2,299 | 2,316 | 27 | 49% |
+| 2026-12-07 | 5,137 | 3,483 | 1,552 | 3 | 77% |
+| 2026-12-08 | 2,895 | 848 | 781 | 0 | 50% |
+| 2026-12-09 | 4,919 | 1,047 | 911 | 34 | 38% |
+| 2026-12-10 | 1,590 | 861 | 741 | 1 | 72% |
+| 2026-12-11 | 2,920 | 1,443 | 831 | 4 | 67% |
+| 2026-12-12 | 4,121 | 1,029 | 909 | 22 | 41% |
+| 2026-12-13 | 2,053 | 835 | 835 | 11 | 52% |
+| 2026-12-14 | 53 | 22 | 23 | 0 | 75% |
 
 ### 🌍 Top 20 Countries (Cloudflare, Last 30 Days)
 | Country | Requests | Threats |
 |---|---|---|
-| US | 38,690 | 32 |
-| BE | 19,109 | 224 |
-| NL | 8,543 | 216 |
-| FR | 3,996 | 7 |
-| SG | 3,739 | 4 |
-| CN | 3,340 | 1 |
-| PL | 3,296 | 48 |
-| DE | 2,974 | 20 |
-| BR | 2,174 | 3 |
-| GB | 2,167 | 0 |
-| CA | 1,694 | 3 |
-| IT | 1,688 | 6 |
-| IN | 1,340 | 5 |
-| AU | 1,229 | 2 |
-| RU | 1,187 | 0 |
-| MX | 978 | 1 |
-| FI | 964 | 11 |
-| PH | 933 | 0 |
-| ID | 915 | 0 |
-| SA | 912 | 0 |
+| US | 40,689 | 29 |
+| BE | 22,933 | 290 |
+| NL | 6,768 | 165 |
+| CN | 3,900 | 1 |
+| FR | 3,861 | 7 |
+| SG | 3,792 | 1 |
+| DE | 3,640 | 20 |
+| PL | 2,715 | 22 |
+| GB | 2,313 | 0 |
+| BR | 2,294 | 3 |
+| IN | 1,666 | 5 |
+| CA | 1,598 | 3 |
+| IT | 1,461 | 6 |
+| RU | 1,396 | 0 |
+| AU | 1,214 | 2 |
+| ID | 1,159 | 0 |
+| HK | 1,091 | 3 |
+| NZ | 1,086 | 3 |
+| PH | 943 | 0 |
+| JP | 895 | 1 |
 
 ---
 
@@ -151,15 +158,15 @@ _What each data source tells us and how they align_
 
 | Metric | GSC (30d) | Cloudflare (30d) | GA4 (28d) | Notes |
 |---|---|---|---|---|
-| Clicks/Sessions | 77 clicks | — | N/A sessions | GSC = organic search only; GA4 = all sources |
-| Page Views | — | 38,231 server hits | N/A | CF includes bots; GA4 is human-only |
-| Impressions | 274 (SERP) | — | — | GSC measures Google search appearance |
+| Clicks/Sessions | 80 clicks | — | N/A sessions | GSC = organic search only; GA4 = all sources |
+| Page Views | — | 41,537 server hits | N/A | CF includes bots; GA4 is human-only |
+| Impressions | 281 (SERP) | — | — | GSC measures Google search appearance |
 
 ### 🎯 Key Insights
 - 🔴 **Brand dependency:** 100% of clicks are branded — the site hasn't broken into non-branded search yet
-- 🟢 **CTR is 28.1%** — strong for the queries we do rank for
+- 🟢 **CTR is 28.5%** — strong for the queries we do rank for
 - 📉 **Impressions are falling** — blog posts need fresher content signals to keep ranking
-- 🟡 **Cloudflare cache hit rate: 45%** — could be improved
+- 🟡 **Cloudflare cache hit rate: 46%** — could be improved
 - 🛡️ **N/A threats blocked** in last 30 days — security posture is healthy
 
 ---
