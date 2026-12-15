@@ -1,35 +1,35 @@
 # 🤖 HentaiVault SEO Auto-Monitor Report
-_Last run: 2026-12-14 13:51:32 UTC • Live mode_
+_Last run: 2026-12-15 13:50:45 UTC • Live mode_
 
 ---
 
 ## 📊 GSC Snapshot (Last 7 Days)
 | Metric | Value |
 |---|---|
-| Total Clicks | **32** |
-| Total Impressions | **93** |
-| Average CTR | **34.41%** |
-| Average Position | **36.8** |
+| Total Clicks | **31** |
+| Total Impressions | **90** |
+| Average CTR | **34.44%** |
+| Average Position | **31.5** |
 
 ## 📅 Week-over-Week Trend
 | Metric | This Week | Last Week | Change |
 |---|---|---|---|
-| Clicks | 32 | 13 | 📈 +19 |
-| Impressions | 93 | 73 | 📈 +20 |
+| Clicks | 31 | 14 | 📈 +17 |
+| Impressions | 90 | 74 | 📈 +16 |
 
 ## 🔍 Top 10 Queries by Clicks
 | Query | Clicks | Impressions | CTR | Position |
 |---|---|---|---|---|
-| `hentaivault` | 32 | 68 | 47.06% | 1.5 |
+| `hentaivault` | 31 | 64 | 48.44% | 1.7 |
 | `hent vault` | 0 | 6 | 0.00% | 4.3 |
 | `hentai streaming site` | 0 | 2 | 0.00% | 8.5 |
 | `hentai valut` | 0 | 3 | 0.00% | 6.3 |
-| `hentai vault` | 0 | 2 | 0.00% | 49.5 |
+| `hentai vault` | 0 | 3 | 0.00% | 48.7 |
 | `hentai vult` | 0 | 1 | 0.00% | 10.0 |
-| `hentaiova` | 0 | 1 | 0.00% | 84.0 |
 | `hentaivasm` | 0 | 1 | 0.00% | 10.0 |
 | `hentaivax` | 0 | 1 | 0.00% | 10.0 |
 | `hentaivf` | 0 | 1 | 0.00% | 59.0 |
+| `hentaivi` | 0 | 1 | 0.00% | 52.0 |
 
 ## ⚠️ Issues Detected
 _No critical issues detected this run._
@@ -43,7 +43,7 @@ _No non-branded queries detected in GSC data yet. Growth expected as blog posts 
 ## 🏥 Traffic Health
 | Signal | Value |
 |---|---|
-| Branded Clicks | 32 (100.0%) |
+| Branded Clicks | 31 (100.0%) |
 | Non-Branded Clicks | 0 (0.0%) |
 | Organic Diversity Score | 0 active non-branded opportunities |
 
