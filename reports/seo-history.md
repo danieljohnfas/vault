@@ -1,18 +1,18 @@
 # 📚 HentaiVault SEO Historical Analysis
-_Generated: 2026-12-07 20:26:58 UTC | Data range: 2025-08-05 → 2026-12-05 (up to 16 months via GSC API)_
+_Generated: 2026-12-15 03:05:44 UTC | Data range: 2025-08-13 → 2026-12-13 (up to 16 months via GSC API)_
 
 ---
 
 ## 1. All-Time Snapshot (Full Available History)
 | Metric | Value |
 | --- | --- |
-| Total Clicks | **1,508** |
-| Total Impressions | **98,042** |
-| Overall CTR | **1.54%** |
-| Average Position | **5.8** |
-| Unique Queries | **2,028** |
+| Total Clicks | **1,545** |
+| Total Impressions | **98,177** |
+| Overall CTR | **1.57%** |
+| Average Position | **6.0** |
+| Unique Queries | **2,034** |
 | Unique Pages | **1,013** |
-| Overall Trend | 📉 Declining (-436 clicks since 2026-05) |
+| Overall Trend | 📉 Declining (-399 clicks since 2026-05) |
 
 ## 2. Monthly Performance Breakdown
 | Month | Clicks | Impressions | CTR | Avg Position |
@@ -24,15 +24,15 @@ _Generated: 2026-12-07 20:26:58 UTC | Data range: 2025-08-05 → 2026-12-05 (up 
 | 2026-09 | 64 (-37) | 296 | 21.62% | 4.6 |
 | 2026-10 | 52 (-12) | 253 | 20.55% | 4.8 |
 | 2026-11 | 97 (+45) | 425 | 22.82% | 3.6 |
-| 2026-12 | 14 (-83) | 78 | 17.95% | 11.7 |
+| 2026-12 | 51 (-46) | 213 | 23.94% | 10.4 |
 
 ## 3. Peak & Trough Months
 | | Month | Value |
 |---|---|---|
 | 🏆 Best clicks     | **2026-06**  | 641 clicks |
-| 📉 Worst clicks    | **2026-12** | 14 clicks |
+| 📉 Worst clicks    | **2026-12** | 51 clicks |
 | 🏆 Best impressions | **2026-06**  | 61,125 |
-| 📉 Worst impressions| **2026-12** | 78 |
+| 📉 Worst impressions| **2026-12** | 213 |
 
 ## 4. Biggest Single-Month Drops (Algorithm Update / Penalty Detection)
 > [!WARNING]
@@ -41,23 +41,23 @@ _Generated: 2026-12-07 20:26:58 UTC | Data range: 2025-08-05 → 2026-12-05 (up 
 ## 5. Branded vs Non-Branded Traffic Split
 | Segment | Clicks | Impressions | CTR | Avg Position |
 | --- | --- | --- | --- | --- |
-| 🏷 Branded | 579 | 3,965 | 14.60% | 23.9 |
-| 🔍 Non-Branded | 405 | 66,939 | 0.61% | 11.9 |
+| 🏷 Branded | 608 | 4,025 | 15.11% | 23.9 |
+| 🔍 Non-Branded | 405 | 66,961 | 0.60% | 12.0 |
 
-_Traffic split: 38% branded / 27% non-branded_
+_Traffic split: 39% branded / 26% non-branded_
 
 ## 6. Device Breakdown
 | Device | Clicks | Impressions | CTR | Avg Position |
 | --- | --- | --- | --- | --- |
-| MOBILE | 1223 | 44435 | 2.8% | 5.9 |
-| DESKTOP | 237 | 51673 | 0.5% | 8.2 |
-| TABLET | 48 | 1934 | 2.5% | 6.3 |
+| MOBILE | 1251 | 44536 | 2.8% | 5.9 |
+| DESKTOP | 245 | 51704 | 0.5% | 8.2 |
+| TABLET | 49 | 1937 | 2.5% | 6.3 |
 
 ## 7. Top 20 Queries by Clicks (All Time)
 | # | Query | Clicks | Impressions | CTR | Avg Position |
 | --- | --- | --- | --- | --- | --- |
-| 1 | `hentaivault` | 448 | 1,407 | 31.84% | 2.0 |
-| 2 | `hentai vault` | 131 | 2,513 | 5.21% | 3.4 |
+| 1 | `hentaivault` | 477 | 1,465 | 32.56% | 1.9 |
+| 2 | `hentai vault` | 131 | 2,515 | 5.21% | 3.4 |
 | 3 | `nhentai alternative` | 48 | 893 | 5.38% | 5.5 |
 | 4 | `hentaimama` | 30 | 14,492 | 0.21% | 6.7 |
 | 5 | `doujin sites` | 26 | 452 | 5.75% | 6.9 |
@@ -80,7 +80,7 @@ _Traffic split: 38% branded / 27% non-branded_
 ## 8. Top 20 Pages by Clicks (All Time)
 | # | Page | Clicks | Impressions | CTR |
 | --- | --- | --- | --- | --- |
-| 1 | / | 756 | 6,357 | 11.89% |
+| 1 | / | 793 | 6,492 | 12.22% |
 | 2 | /blog/nhentai-alternatives-2026 | 232 | 14,065 | 1.65% |
 | 3 | /category/manga-doujin | 57 | 15,661 | 0.36% |
 | 4 | http://hentaivault.me/ | 49 | 394 | 12.44% |
@@ -123,9 +123,9 @@ _These queries already rank on page 1-2 but aren't being clicked. Fixing titles/
 | `best hentai sites 2026` | 374 | 0.27% | 13.8 | 🟡 Improve content/description |
 
 ## 10. 🧠 Key Insights & Recommendations
-- 🟢 **Healthy branded/non-branded split** (38% branded). Diversified traffic sources.
+- 🟢 **Healthy branded/non-branded split** (39% branded). Diversified traffic sources.
 
-- 🟢 **Average position is 5.8** — strong page 1 visibility.
+- 🟢 **Average position is 6.0** — strong page 1 visibility.
 
 - 🔴 **Biggest traffic drop detected**: 552 clicks lost in 2026-07 vs 2026-06. Check for [Google Core Update](https://developers.google.com/search/updates/ranking) history for this date.
 
