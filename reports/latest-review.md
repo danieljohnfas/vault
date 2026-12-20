@@ -1,4 +1,4 @@
-# 🏥 HentaiVault Weekly Health Report — 2026-12-14
+# 🏥 HentaiVault Weekly Health Report — 2026-12-20
 
 _Generated automatically every Sunday. Review actions logged below._
 
@@ -8,35 +8,34 @@ _Generated automatically every Sunday. Review actions logged below._
 
 | Workflow | ✅ Pass | ❌ Fail | Last Run | Status |
 |---|---|---|---|---|
-| 🟢 📊 Weekly Health & Security Review | 0 | 0 | 2026-12-13 | in_progress |
-| 🟢 🩺 Daily Deadlink Checker | 6 | 0 | 2026-12-13 | success |
-| 🟢 🗓️ Daily Site Addition | 7 | 0 | 2026-12-13 | success |
-| 🟢 🤖 SEO Auto-Monitor & Auto-Fix | 10 | 0 | 2026-12-13 | success |
-| 🟢 🕵️ Scout V3 | 10 | 0 | 2026-12-13 | success |
-| 🟢 🛡️ Minor-safety sweep | 8 | 0 | 2026-12-13 | success |
-| 🟢 📣 Release listings & IndexNow | 6 | 0 | 2026-12-13 | success |
-| 🟢 📚 SEO Historical Analysis | 1 | 0 | 2026-12-07 | success |
+| 🟢 📊 Weekly Health & Security Review | 0 | 0 | 2026-12-20 | in_progress |
+| 🟢 🩺 Daily Deadlink Checker | 4 | 0 | 2026-12-20 | in_progress |
+| 🟢 🗓️ Daily Site Addition | 5 | 0 | 2026-12-20 | success |
+| 🟢 🤖 SEO Auto-Monitor & Auto-Fix | 13 | 0 | 2026-12-20 | success |
+| 🟢 🕵️ Scout V3 | 14 | 0 | 2026-12-20 | success |
+| 🟢 🛡️ Minor-safety sweep | 8 | 0 | 2026-12-20 | success |
+| 🟢 📣 Release listings & IndexNow | 4 | 0 | 2026-12-19 | success |
 
 ## 🗄️ Cloudflare D1 Database
 
 | Metric | Value |
 |---|---|
-| Total sites | **4983** |
-| New this week | **248** |
+| Total sites | **5268** |
+| New this week | **350** |
 
 **Category Breakdown:**
 
 | Category | Count |
 |---|---|
-| Adult Tubes & Studios | 3777 |
-| Creator Platforms | 345 |
-| Hentai Streaming | 150 |
-| Manga & Doujinshi | 146 |
-| Games & Visual Novels | 141 |
+| Adult Tubes & Studios | 4002 |
+| Creator Platforms | 373 |
+| Hentai Streaming | 153 |
+| Games & Visual Novels | 151 |
+| Manga & Doujinshi | 147 |
 | Anime Streaming | 114 |
 | Communities & Forums | 106 |
-| Immersive & Interactive | 96 |
-| Downloads & Torrents | 67 |
+| Immersive & Interactive | 105 |
+| Downloads & Torrents | 76 |
 | Image Boards (Boorus) | 38 |
 | Adult Studios | 1 |
 | Communities | 1 |
@@ -50,8 +49,8 @@ _sites-queue.json not found — daily-add pipeline may be broken._
 
 | Metric | Value |
 |---|---|
-| Total requests (7d) | **15,300** |
-| Total errors (7d) | **0** |
+| Total requests (7d) | **26,571** |
+| Total errors (7d) | **1** |
 | Error rate | 🟢 **0.00%** |
 
 ## 🔒 Security & Config Audit
@@ -74,17 +73,26 @@ _sites-queue.json not found — daily-add pipeline may be broken._
 ## 📝 Recent Commits (Last 7 Days)
 
 ```
+caa521c 2026-12-20 🤖 seo-bot: auto-fixes & status report [2026-12-20 11:58 UTC] [skip ci]
+7c7353a 2026-12-20 🤖 seo-bot: auto-fixes & status report [2026-12-20 04:45 UTC] [skip ci]
+6d5192f 2026-12-19 🤖 seo-bot: auto-fixes & status report [2026-12-19 21:09 UTC] [skip ci]
+cbf7b9f 2026-12-19 🤖 seo-bot: auto-fixes & status report [2026-12-19 16:55 UTC] [skip ci]
+365f6dd 2026-12-19 🤖 seo-bot: auto-fixes & status report [2026-12-19 11:52 UTC] [skip ci]
+a8dc788 2026-12-19 🤖 seo-bot: auto-fixes & status report [2026-12-19 04:55 UTC] [skip ci]
+80f22f8 2026-12-18 🤖 seo-bot: auto-fixes & status report [2026-12-18 21:51 UTC] [skip ci]
+b0471e3 2026-12-18 🤖 seo-bot: auto-fixes & status report [2026-12-18 12:30 UTC] [skip ci]
+f019b5e 2026-12-18 🤖 seo-bot: auto-fixes & status report [2026-12-18 05:04 UTC] [skip ci]
+0028fb0 2026-12-17 🤖 seo-bot: auto-fixes & status report [2026-12-17 21:58 UTC] [skip ci]
+c6da2b6 2026-12-17 🤖 seo-bot: auto-fixes & status report [2026-12-17 12:50 UTC] [skip ci]
+131f527 2026-12-17 🤖 seo-bot: auto-fixes & status report [2026-12-17 05:39 UTC] [skip ci]
+2d6b330 2026-12-16 🤖 seo-bot: auto-fixes & status report [2026-12-16 20:58 UTC] [skip ci]
+3f6a32f 2026-12-16 🤖 seo-bot: auto-fixes & status report [2026-12-16 08:28 UTC] [skip ci]
+d93602a 2026-12-15 🤖 seo-bot: auto-fixes & status report [2026-12-15 13:50 UTC] [skip ci]
+1faccf8 2026-12-15 chore(seo): historical analysis report [2026-12-15]
+a95e556 2026-12-14 🤖 seo-bot: auto-fixes & status report [2026-12-14 13:51 UTC] [skip ci]
+49185bf 2026-12-14 📊 analytics: full multi-source report [2026-12-14 00:41 UTC]
+b041bf8 2026-12-14 chore(review): weekly health report [2026-12-14]
 d6830eb 2026-12-13 🤖 seo-bot: auto-fixes & status report [2026-12-13 21:19 UTC] [skip ci]
-bc27e21 2026-12-13 🤖 seo-bot: auto-fixes & status report [2026-12-13 04:17 UTC] [skip ci]
-c115511 2026-12-12 🤖 seo-bot: auto-fixes & status report [2026-12-12 09:24 UTC] [skip ci]
-2b24b5c 2026-12-11 🤖 seo-bot: auto-fixes & status report [2026-12-11 14:53 UTC] [skip ci]
-669cd63 2026-12-10 🤖 seo-bot: auto-fixes & status report [2026-12-10 22:26 UTC] [skip ci]
-9cb1bbe 2026-12-10 🤖 seo-bot: auto-fixes & status report [2026-12-10 02:52 UTC] [skip ci]
-d3024a5 2026-12-09 🤖 seo-bot: auto-fixes & status report [2026-12-09 11:03 UTC] [skip ci]
-9f3f293 2026-12-08 🤖 seo-bot: auto-fixes & status report [2026-12-08 18:06 UTC] [skip ci]
-9a95c16 2026-12-08 🤖 seo-bot: auto-fixes & status report [2026-12-08 01:49 UTC] [skip ci]
-7726956 2026-12-07 chore(seo): historical analysis report [2026-12-07]
-3230016 2026-12-07 🤖 seo-bot: auto-fixes & status report [2026-12-07 07:50 UTC] [skip ci]
 ```
 
 ## 🔍 SEO Quick Checks
