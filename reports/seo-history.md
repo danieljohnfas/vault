@@ -1,18 +1,18 @@
 # 📚 HentaiVault SEO Historical Analysis
-_Generated: 2026-12-21 16:31:13 UTC | Data range: 2025-08-19 → 2026-12-19 (up to 16 months via GSC API)_
+_Generated: 2026-12-28 17:27:22 UTC | Data range: 2025-08-26 → 2026-12-26 (up to 16 months via GSC API)_
 
 ---
 
 ## 1. All-Time Snapshot (Full Available History)
 | Metric | Value |
 | --- | --- |
-| Total Clicks | **1,564** |
-| Total Impressions | **98,311** |
-| Overall CTR | **1.59%** |
-| Average Position | **6.0** |
-| Unique Queries | **2,037** |
+| Total Clicks | **1,576** |
+| Total Impressions | **98,400** |
+| Overall CTR | **1.60%** |
+| Average Position | **5.9** |
+| Unique Queries | **2,039** |
 | Unique Pages | **1,013** |
-| Overall Trend | 📉 Declining (-380 clicks since 2026-05) |
+| Overall Trend | 📉 Declining (-368 clicks since 2026-05) |
 
 ## 2. Monthly Performance Breakdown
 | Month | Clicks | Impressions | CTR | Avg Position |
@@ -24,7 +24,7 @@ _Generated: 2026-12-21 16:31:13 UTC | Data range: 2025-08-19 → 2026-12-19 (up 
 | 2026-09 | 64 (-37) | 296 | 21.62% | 4.6 |
 | 2026-10 | 52 (-12) | 253 | 20.55% | 4.8 |
 | 2026-11 | 97 (+45) | 425 | 22.82% | 3.6 |
-| 2026-12 | 70 (-27) | 347 | 20.17% | 9.0 |
+| 2026-12 | 82 (-15) | 436 | 18.81% | 7.6 |
 
 ## 3. Peak & Trough Months
 | | Month | Value |
@@ -41,23 +41,23 @@ _Generated: 2026-12-21 16:31:13 UTC | Data range: 2025-08-19 → 2026-12-19 (up 
 ## 5. Branded vs Non-Branded Traffic Split
 | Segment | Clicks | Impressions | CTR | Avg Position |
 | --- | --- | --- | --- | --- |
-| 🏷 Branded | 621 | 4,093 | 15.17% | 21.5 |
-| 🔍 Non-Branded | 406 | 66,973 | 0.61% | 12.0 |
+| 🏷 Branded | 631 | 4,145 | 15.22% | 21.5 |
+| 🔍 Non-Branded | 406 | 66,979 | 0.61% | 12.0 |
 
 _Traffic split: 40% branded / 26% non-branded_
 
 ## 6. Device Breakdown
 | Device | Clicks | Impressions | CTR | Avg Position |
 | --- | --- | --- | --- | --- |
-| MOBILE | 1265 | 44646 | 2.8% | 5.9 |
-| DESKTOP | 249 | 51725 | 0.5% | 8.2 |
+| MOBILE | 1275 | 44723 | 2.9% | 5.9 |
+| DESKTOP | 251 | 51737 | 0.5% | 8.2 |
 | TABLET | 50 | 1940 | 2.6% | 6.3 |
 
 ## 7. Top 20 Queries by Clicks (All Time)
 | # | Query | Clicks | Impressions | CTR | Avg Position |
 | --- | --- | --- | --- | --- | --- |
-| 1 | `hentaivault` | 490 | 1,528 | 32.07% | 1.9 |
-| 2 | `hentai vault` | 131 | 2,519 | 5.20% | 3.4 |
+| 1 | `hentaivault` | 500 | 1,578 | 31.69% | 2.0 |
+| 2 | `hentai vault` | 131 | 2,521 | 5.20% | 3.4 |
 | 3 | `nhentai alternative` | 48 | 893 | 5.38% | 5.5 |
 | 4 | `hentaimama` | 30 | 14,492 | 0.21% | 6.7 |
 | 5 | `doujin sites` | 26 | 452 | 5.75% | 6.9 |
@@ -80,7 +80,7 @@ _Traffic split: 40% branded / 26% non-branded_
 ## 8. Top 20 Pages by Clicks (All Time)
 | # | Page | Clicks | Impressions | CTR |
 | --- | --- | --- | --- | --- |
-| 1 | / | 812 | 6,626 | 12.25% |
+| 1 | / | 824 | 6,715 | 12.27% |
 | 2 | /blog/nhentai-alternatives-2026 | 232 | 14,065 | 1.65% |
 | 3 | /category/manga-doujin | 57 | 15,661 | 0.36% |
 | 4 | http://hentaivault.me/ | 49 | 394 | 12.44% |
@@ -125,7 +125,7 @@ _These queries already rank on page 1-2 but aren't being clicked. Fixing titles/
 ## 10. 🧠 Key Insights & Recommendations
 - 🟢 **Healthy branded/non-branded split** (40% branded). Diversified traffic sources.
 
-- 🟢 **Average position is 6.0** — strong page 1 visibility.
+- 🟢 **Average position is 5.9** — strong page 1 visibility.
 
 - 🔴 **Biggest traffic drop detected**: 552 clicks lost in 2026-07 vs 2026-06. Check for [Google Core Update](https://developers.google.com/search/updates/ranking) history for this date.
 
