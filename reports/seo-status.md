@@ -1,5 +1,5 @@
 # 🤖 HentaiVault SEO Auto-Monitor Report
-_Last run: 2026-12-31 23:26:04 UTC • Live mode_
+_Last run: 2027-01-01 06:34:30 UTC • Live mode_
 
 ---
 
@@ -7,31 +7,31 @@ _Last run: 2026-12-31 23:26:04 UTC • Live mode_
 | Metric | Value |
 |---|---|
 | Total Clicks | **11** |
-| Total Impressions | **65** |
-| Average CTR | **16.92%** |
+| Total Impressions | **67** |
+| Average CTR | **16.42%** |
 | Average Position | **21.9** |
 
 ## 📅 Week-over-Week Trend
 | Metric | This Week | Last Week | Change |
 |---|---|---|---|
-| Clicks | 11 | 14 | 📉 -3 |
-| Impressions | 65 | 78 | 📉 -13 |
+| Clicks | 11 | 13 | 📉 -2 |
+| Impressions | 67 | 71 | 📉 -4 |
 
 ## 🔍 Top 10 Queries by Clicks
 | Query | Clicks | Impressions | CTR | Position |
 |---|---|---|---|---|
-| `hentaivault` | 11 | 58 | 18.97% | 2.8 |
+| `hentaivault` | 11 | 59 | 18.64% | 3.0 |
 | `hentai vault` | 0 | 2 | 0.00% | 18.0 |
-| `hentai volt` | 0 | 2 | 0.00% | 2.5 |
+| `hentai volt` | 0 | 3 | 0.00% | 2.7 |
 | `hentaiviol` | 0 | 1 | 0.00% | 99.0 |
 | `hentaivnteal` | 0 | 1 | 0.00% | 6.0 |
 | `hintai vault` | 0 | 1 | 0.00% | 3.0 |
 
 ## ⚠️ Issues Detected
-- 🔴 Clicks dropped 21.4% vs last week (14 → 11)
+_No critical issues detected this run._
 
 ## 🔧 Fixes Applied This Run
-_No automatic fixes needed this run._
+- ✅ Refreshed meta descriptions in 9 blog posts with 2027 year signal
 
 ## 🚀 Non-Branded Keyword Opportunities
 _No non-branded queries detected in GSC data yet. Growth expected as blog posts mature._
